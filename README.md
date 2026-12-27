@@ -9,17 +9,10 @@ Assets are served from:
 
 ## README Assets
 
-- `assets/jk-log.gif`
-- `assets/jk-log.png`
-- `assets/jk-log-help.png`
-- `assets/jk-log-selection.png`
-- `assets/jk-log-expanded.png`
-- `assets/jk-diff.gif`
-- `assets/jk-diff.png`
-- `assets/jk-diff-help.png`
-- `assets/jk-diff-search.png`
-- `assets/jk-diff-folded-hunk.png`
-- `assets/jk-diff-folded-file.png`
+The jk README uses the files for its version, so old releases keep their own images:
+
+- jk 0.4: `assets/jk-log-v4.gif` and `assets/jk-diff-v4.gif`, with stills in `assets/*-v4.png`
+- jk 0.3: `assets/jk-log-v3.gif` and `assets/jk-diff-v3.gif`
 
 ## Rules
 
